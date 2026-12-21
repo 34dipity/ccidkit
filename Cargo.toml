@@ -19,13 +19,9 @@ edition = "2024"
 # Floor imposed by edition 2024.
 rust-version = "1.85"
 license = "MIT OR Apache-2.0"
-authors = ["Yasunobu Sakashita <crates.tank733@slmails.com>"]
+authors = ["Yasunobu Sakashita"]
 repository = "https://github.com/P4suta/ccidkit"
 homepage = "https://github.com/P4suta/ccidkit"
-
-# `ccidkit` is the only published library. The CLI may name only the library, and the
-# maintainer tools may name the library plus tool-only dependencies. The implementation
-# architecture lives inside the library and is enforced by `just purity`.
 
 [workspace.lints.clippy]
 pedantic = { level = "warn", priority = -1 }
@@ -34,11 +30,9 @@ unwrap_used = "warn"
 expect_used = "warn"
 panic = "warn"
 unreachable = "warn"
-# Every message length, slot count, ATR byte count, and `dwLength` field comes from the
-# device being spoken to. Arithmetic on those numbers must state what it does on overflow.
+# SAFETY: Reader-supplied message lengths, slot counts, ATR sizes and `dwLength` require explicit overflow handling.
 arithmetic_side_effects = "warn"
-# Index and slice panics are the classic parser vulnerability; model, CCID, and T=1
-# modules parse bytes a reader produced.
+# SAFETY: Bounds checks prevent malformed reader data from panicking the model, CCID and T=1 parsers.
 indexing_slicing = "warn"
 missing_errors_doc = "allow"
 
@@ -46,8 +40,7 @@ missing_errors_doc = "allow"
 missing_docs = "warn"
 missing_debug_implementations = "warn"
 unreachable_pub = "warn"
-# The library additionally carries `forbid(unsafe_code)`; this lint protects any future
-# workspace target that forgets to opt into the same crate-level rule.
+# SAFETY: Targets outside the library's `forbid(unsafe_code)` boundary must mark unsafe operations explicitly.
 unsafe_op_in_unsafe_fn = "deny"
 
 [profile.release]
