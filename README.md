@@ -24,7 +24,7 @@ mise x -- cargo run --locked -p ccid-cli -- --help
 ## Contact
 
 Report bugs and request features in [GitHub Issues](https://github.com/P4suta/ccidkit/issues).
-For private inquiries or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
+For general questions, private inquiries, or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
 Follow the [security policy](SECURITY.md) to report a vulnerability.
 
 ## License
