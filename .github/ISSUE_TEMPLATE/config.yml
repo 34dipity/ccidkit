@@ -11,7 +11,7 @@ contact_links:
     url: https://github.com/frankmorgner/vsmartcard
     about: The virtual reader and card used as a hardware-free oracle.
   - name: Security vulnerability
-    url: https://github.com/P4suta/ccidkit/security/advisories/new
+    url: https://github.com/34dipity/ccidkit/security/advisories/new
     about: >-
       Report privately instead of opening an issue. A panic, a hang, or an unbounded
       allocation driven by a device's answer belongs here.
