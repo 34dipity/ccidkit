@@ -5,7 +5,7 @@ Access smart cards through USB CCID, PC/SC, and virtual readers in Rust.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/ccidkit.git
+git clone https://github.com/34dipity/ccidkit.git
 cd ccidkit
 mise trust
 mise install
@@ -23,7 +23,7 @@ mise x -- cargo run --locked -p ccid-cli -- --help
 
 ## Contact
 
-Report bugs and request features in [GitHub Issues](https://github.com/P4suta/ccidkit/issues).
+Report bugs and request features in [GitHub Issues](https://github.com/34dipity/ccidkit/issues).
 For general questions, private inquiries, or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
 Follow the [security policy](SECURITY.md) to report a vulnerability.
 

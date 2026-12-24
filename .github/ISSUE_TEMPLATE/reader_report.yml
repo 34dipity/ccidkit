@@ -15,7 +15,7 @@ body:
         exactly what such an entry needs. Attach the output of `ccdev doctor`; it collects
         the portable reader and backend facts without making a quirk decision for you.
 
-        [adr0009]: https://github.com/P4suta/ccidkit/blob/main/docs/adr/0009-quirks-are-data-with-provenance.md
+        [adr0009]: https://github.com/34dipity/ccidkit/blob/main/docs/adr/0009-quirks-are-data-with-provenance.md
 
   - type: input
     id: identity

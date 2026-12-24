@@ -14,7 +14,7 @@ body:
         usually a `crates/ccidkit/quirks/readers.toml` entry with evidence. For a panic,
         a hang, or an
         allocation driven by a device's answer, report it privately through
-        [a security advisory](https://github.com/P4suta/ccidkit/security/advisories/new)
+        [a security advisory](https://github.com/34dipity/ccidkit/security/advisories/new)
         rather than here.
 
   - type: textarea

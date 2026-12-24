@@ -3,29 +3,30 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 
 # Default owner for everything.
-* @P4suta
+* @34dipity
 
 # Architecture-affecting files require extra scrutiny.
-/Cargo.toml @P4suta
-/Cargo.lock @P4suta
-/rust-toolchain.toml @P4suta
-/.github/ @P4suta
-/Justfile @P4suta
-/deny.toml @P4suta
-/release-plz.toml @P4suta
+/Cargo.toml @34dipity
+/Cargo.lock @34dipity
+/rust-toolchain.toml @34dipity
+/.github/ @34dipity
+/Justfile @34dipity
+/deny.toml @34dipity
+/release-plz.toml @34dipity
 
-# The frozen decisions. A change here changes what the library is allowed to be.
-/docs/adr/ @P4suta
-/ARCHITECTURE.md @P4suta
+# The frozen decisions.
+# A change here changes what the library is allowed to be.
+/docs/adr/ @34dipity
+/ARCHITECTURE.md @34dipity
 
 # The gates that keep the graph, pure modules, and quirk schema true.
-/xtask/ @P4suta
+/xtask/ @34dipity
 
 # The sole public library and its two binary-only consumers.
-/crates/ccidkit/ @P4suta
-/crates/ccid-cli/ @P4suta
-/crates/ccid-driverkit/ @P4suta
+/crates/ccidkit/ @34dipity
+/crates/ccid-cli/ @34dipity
+/crates/ccid-driverkit/ @34dipity
 
-# Every entry is a claim about someone's hardware, backed by a reproduction. Bulk edits
-# here are how a quirk table becomes folklore.
-/crates/ccidkit/quirks/ @P4suta
+# Every entry is a claim about someone's hardware, backed by a reproduction.
+# Bulk edits here are how a quirk table becomes folklore.
+/crates/ccidkit/quirks/ @34dipity

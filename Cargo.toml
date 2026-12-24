@@ -20,8 +20,8 @@ edition = "2024"
 rust-version = "1.85"
 license = "MIT OR Apache-2.0"
 authors = ["Yasunobu Sakashita"]
-repository = "https://github.com/P4suta/ccidkit"
-homepage = "https://github.com/P4suta/ccidkit"
+repository = "https://github.com/34dipity/ccidkit"
+homepage = "https://github.com/34dipity/ccidkit"
 
 [workspace.lints.clippy]
 pedantic = { level = "warn", priority = -1 }

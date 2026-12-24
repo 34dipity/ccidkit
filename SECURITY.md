@@ -32,4 +32,4 @@ Expect an acknowledgement within seven days.
 
 While the project is pre-1.0, only the latest release receives fixes.
 
-[advisories]: https://github.com/P4suta/ccidkit/security/advisories/new
+[advisories]: https://github.com/34dipity/ccidkit/security/advisories/new
